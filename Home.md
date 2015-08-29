@@ -5,4 +5,4 @@ As the name suggest it's an implementation of the popular front-end framework [B
 ## Table of Contents
 
 * Installation
-* Shortcodes
+* [Shortcodes](https://github.com/webdevsuperfast/Bootstrap-for-Genesis/wiki/Shortcodes)
