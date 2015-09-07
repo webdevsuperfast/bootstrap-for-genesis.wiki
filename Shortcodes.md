@@ -1,4 +1,4 @@
-With the power of WordPress shortcodes, the theme comes with awesome Bootstrap shortcodes to be use on your site.
+With the power of WordPress shortcodes, the theme comes with awesome Bootstrap shortcodes to be use on your site. These shortcodes supports [nested shortcodes](http://codex.wordpress.org/Shortcode_API#Nested_Shortcodes) by default.
 
 ## Badges
 
