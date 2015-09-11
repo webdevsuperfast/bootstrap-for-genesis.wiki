@@ -27,7 +27,9 @@ Arguments:
 * `class` - Add pre-defined Bootstrap alert class or your own custom class. `alert` classes is added by default.
 
 Example:
-```[alert class="alert-info"]<strong>Well done!</strong> You successfully read this important alert message.[/alert]```
+```
+[alert class="alert-info"]<strong>Well done!</strong> You successfully read this important alert message.[/alert]
+```
 
 ## Labels
 
@@ -35,7 +37,9 @@ Arguments:
 * `class` - Add pre-defined Bootstrap label class or your own. `label` class is added by default.
 
 Example:
-```[label class="label-default"]Default[/label]```
+```
+[label class="label-default"]Default[/label]
+```
 
 ## Thumbnails
 
@@ -46,7 +50,9 @@ Arguments:
 * `alt` - Adds `alt` attribute into the image.
 
 Example:
-```[thumbnail link="#" image="http://example.com/wp-content/uploads/2015/08/4-predone.jpg"]```
+```
+[thumbnail link="#" image="http://example.com/wp-content/uploads/2015/08/4-predone.jpg"]
+```
 
 ## Text
 
@@ -55,4 +61,6 @@ Arguments:
 * `wrap` - wrap the text inside an `html` tag. Defaults to `p` tag.
 
 Example:
-```[text]Fusce dapibus, tellus ac cursus commodo, tortor mauris nibh.[/text]```
+```
+[text]Fusce dapibus, tellus ac cursus commodo, tortor mauris nibh.[/text]
+```
