@@ -1,6 +1,6 @@
 With the power of WordPress shortcodes, the theme comes with awesome Bootstrap shortcodes to be use on your site. These shortcodes supports [nested shortcodes](http://codex.wordpress.org/Shortcode_API#Nested_Shortcodes) by default.
 
-## Badges
+### Badges
 
 Arguments:
 * `class` - Add pre-defined Bootstrap or own class. Adds `badge` class by default.
@@ -10,7 +10,7 @@ Example:
 [badge]1[/badge]
 ```
 
-## Buttons
+### Buttons
 
 Arguments:
 * `class` - Add pre-defined Bootstrap button classes or your own custom class. Adds `btn` class by default.
@@ -21,7 +21,7 @@ Example:
 [button class="btn-lg btn-primary" link="http://getbootstrap.com"]This is a primary button[/button]
 ```
 
-## Alerts
+### Alerts
 
 Arguments:
 * `class` - Add pre-defined Bootstrap alert class or your own custom class. `alert` classes is added by default.
@@ -31,7 +31,7 @@ Example:
 [alert class="alert-info"]<strong>Well done!</strong> You successfully read this important alert message.[/alert]
 ```
 
-## Labels
+### Labels
 
 Arguments:
 * `class` - Add pre-defined Bootstrap label class or your own. `label` class is added by default.
@@ -41,7 +41,7 @@ Example:
 [label class="label-default"]Default[/label]
 ```
 
-## Thumbnails
+### Thumbnails
 
 Arguments:
 * `class` - Add pre-defined Bootstrap thumbnail class or your own. `thumbnail` class is added by default.
@@ -54,7 +54,7 @@ Example:
 [thumbnail link="#" image="http://example.com/wp-content/uploads/2015/08/4-predone.jpg"]
 ```
 
-## Text
+### Text
 
 Arguments:
 * `class` - Add pre-defined Bootstrap text class or your own. `text` class added by default.
